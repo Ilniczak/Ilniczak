@@ -2,7 +2,7 @@
 
 I am the CEO and co-founder of [Frame Robotics](https://framerobotics.ai). We want the person who knows a job to be able to teach it to a robot: describe the work, show it on video, and get a skill the robot can run. Today that takes an engineer.
 
-I came to robotics from software, because it fascinates and excites me and I see huge potential there. I think the AI we know today is only the beginning of something bigger, and that the real breakthrough will come when it learns to work with its hands.
+I also study Management and AI. I came to robotics from software, because it fascinates and excites me and I see huge potential there. I think the AI we know today is only the beginning of something bigger, and that the real breakthrough will come when it learns to work with its hands.
 
 [![Two simulated robots with the same task. The left one misses the cube and carries on with an empty hand. The right one goes back and picks it up.](https://raw.githubusercontent.com/Ilniczak/second-try/main/media/second-try.gif)](https://github.com/Ilniczak/second-try)
 
