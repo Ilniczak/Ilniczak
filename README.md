@@ -1,0 +1,29 @@
+# Dominik Ilnicki
+
+I am the CEO and co-founder of [Frame Robotics](https://framerobotics.ai). We want the person who knows a job to be able to teach it to a robot: describe the work, show it on video, and get a skill the robot can run. Today that takes an engineer.
+
+I came to robotics from software, because it fascinates and excites me and I see huge potential there. I think the AI we know today is only the beginning of something bigger, and that the real breakthrough will come when it learns to work with its hands.
+
+[![Two simulated robots with the same task. The left one misses the cube and carries on with an empty hand. The right one goes back and picks it up.](https://raw.githubusercontent.com/Ilniczak/second-try/main/media/second-try.gif)](https://github.com/Ilniczak/second-try)
+
+The robot on the left misses the cube and carries on with an empty hand. The one on the right feels that nothing is there and tries again. Both run the same trained policy.
+
+## Robotics
+
+I have been learning robotics for some time now, and these projects are how I do it. Most of them look for mistakes that nobody notices, in robots or in the data they are trained on.
+
+- [second-try](https://github.com/Ilniczak/second-try) notices a failed grasp from the gripper and repeats it. On 500 new simulated scenes its success rate rose from 86.2% to **93.0%**.
+- [ghost-grasps](https://github.com/Ilniczak/ghost-grasps) finds recordings where the hand grasps but the gripper sensor is dead, then reads the missing signal from the camera. One public dataset had **779** of them.
+- [other-hand](https://github.com/Ilniczak/other-hand) checks from motion whether a dataset's cameras have the right names. Left and right were swapped in **38 of the 542** two-arm datasets with a clear answer.
+- [worth-it](https://github.com/Ilniczak/worth-it) calculates the highest price a warehouse can pay for a picking robot. With my starting values it is 554,000 zł in Poland and 1,228,000 zł in Germany.
+
+The robot results come from simulation and public recordings. I have not tested them on a physical robot, and each README says what else the numbers leave open.
+
+## Software
+
+Two of my web apps are public, both about Warsaw.
+
+- [gry.waw.pl](https://gry.waw.pl) is a set of ten short browser games about the city, in Polish and without a framework ([code](https://github.com/Ilniczak/gry-waw)).
+- [stolik](https://stolik-lime.vercel.app) is a map of cafés, coworking spaces and libraries, rated for working on a laptop ([code](https://github.com/Ilniczak/stolik)).
+
+I write the code with Claude Code. If you find a mistake in my numbers, please open an issue in that project.
