@@ -21,9 +21,10 @@ The robot results come from simulation and public recordings. I have not tested 
 
 ## Software
 
-Two of my web apps are public, both about Warsaw.
+Three of my web apps are public, all about Warsaw.
 
 - [gry.waw.pl](https://gry.waw.pl) is a set of ten short browser games about the city, in Polish and without a framework ([code](https://github.com/Ilniczak/gry-waw)).
 - [stolik](https://stolik-lime.vercel.app) is a map of cafés, coworking spaces and libraries, rated for working on a laptop ([code](https://github.com/Ilniczak/stolik)).
+- [Słońce na końcu ulicy](https://slonce-na-koncu-ulicy.vercel.app) calculates when the sun sets exactly at the end of ten Warsaw streets, and where to stand to see it ([code](https://github.com/Ilniczak/slonce-na-koncu-ulicy)).
 
 I write the code with Claude Code. If you find a mistake in my numbers, please open an issue in that project.
