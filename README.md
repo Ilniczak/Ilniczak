@@ -14,7 +14,7 @@ I have been learning robotics for some time now, and these projects are how I do
 
 - [second-try](https://github.com/Ilniczak/second-try) notices a failed grasp from the gripper and repeats it. On 500 new simulated scenes its success rate rose from 86.2% to **93.0%**.
 - [ghost-grasps](https://github.com/Ilniczak/ghost-grasps) finds recordings where the hand grasps but the gripper sensor is dead, then reads the missing signal from the camera. One public dataset had **779** of them.
-- [other-hand](https://github.com/Ilniczak/other-hand) checks from motion whether a dataset's cameras have the right names. Left and right were swapped in **38 of the 542** two-arm datasets with a clear answer.
+- [other-hand](https://github.com/Ilniczak/other-hand) checks from motion whether a dataset's cameras have the right names. Left and right were swapped in **38 of the 542** two-arm datasets with a clear answer. [Look up a dataset](https://huggingface.co/spaces/Ilniczak/wrist-camera-check) in the browser.
 - [worth-it](https://github.com/Ilniczak/worth-it) calculates the highest price a warehouse can pay for a picking robot. With my starting values it is 554,000 zł in Poland and 1,228,000 zł in Germany.
 
 The robot results come from simulation and public recordings. I have not tested them on a physical robot, and each README says what else the numbers leave open.
