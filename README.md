@@ -1,6 +1,8 @@
 # Dominik Ilnicki
 
-I am the CEO and co-founder of [Frame Robotics](https://framerobotics.ai). We want the person who knows a job to be able to teach it to a robot: describe the work, show it on video, and get a skill the robot can run. Today that takes an engineer.
+I am a co-founder of [Frame Robotics](https://framerobotics.ai). We help companies automate recurring work with robots. We take care of integration and testing on site, and operators get a single interface where they assign tasks in plain language and see how the robots are doing in every location.
+
+Our first pilots are in agriculture and retail. On farms we are testing livestock monitoring and perimeter inspection. For retail we are preparing pilots for shelf replenishment and online order fulfillment. Each pilot has to show how much work the robots can reliably handle, how much staff time they save, and whether that justifies a wider rollout.
 
 I also study Management and AI at Kozminski University. I came to robotics from software, because it fascinates and excites me and I see huge potential there. I think the AI we know today is only the beginning of something bigger, and that the real breakthrough will come when it learns to work with its hands.
 
@@ -10,7 +12,7 @@ The robot on the left misses the cube and carries on with an empty hand. The one
 
 ## Robotics
 
-I have been learning robotics for some time now, and these projects are how I do it. Most of them look for mistakes that nobody notices, in robots or in the data they are trained on.
+I have been learning robotics for some time now, and these projects of my own are how I do it. Most of them look for mistakes that nobody notices, in robots or in the data they are trained on.
 
 - [second-try](https://github.com/Ilniczak/second-try) notices a failed grasp from the gripper and repeats it. On 500 new simulated scenes its success rate rose from 86.2% to **93.0%**.
 - [ghost-grasps](https://github.com/Ilniczak/ghost-grasps) finds recordings where the hand grasps but the gripper sensor is dead, then reads the missing signal from the camera. One public dataset had **779** of them.
@@ -27,4 +29,4 @@ Three of my web apps are public, all about Warsaw.
 - [stolik](https://stolik-lime.vercel.app) is a map of cafés, coworking spaces and libraries, rated for working on a laptop ([code](https://github.com/Ilniczak/stolik)).
 - [Słońce na końcu ulicy](https://slonce-na-koncu-ulicy.vercel.app) calculates when the sun sets exactly at the end of ten Warsaw streets, and where to stand to see it ([code](https://github.com/Ilniczak/slonce-na-koncu-ulicy)).
 
-I write the code with Claude Code. If you find a mistake in my numbers, please open an issue in that project.
+I build with the help of AI tools. If you find a mistake in my numbers, please open an issue in that project.
