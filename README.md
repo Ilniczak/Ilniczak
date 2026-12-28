@@ -45,4 +45,6 @@ Three of my web apps are public, all about Warsaw.
 - [stolik](https://stolik-lime.vercel.app) is a map of cafés, coworking spaces and libraries, rated for working on a laptop ([code](https://github.com/Ilniczak/stolik)).
 - [Słońce na końcu ulicy](https://slonce-na-koncu-ulicy.vercel.app) calculates when the sun sets exactly at the end of ten Warsaw streets, and where to stand to see it ([code](https://github.com/Ilniczak/slonce-na-koncu-ulicy)).
 
+[airpointer](https://github.com/Ilniczak/airpointer) turns an AirPods case into a mouse for the Mac. The original is by [Andy Gao](https://github.com/musubipapi/airpointer). I added a desk mode where you slide the case like a mouse, scrolling by twisting it, and a double flick to switch spaces.
+
 I build with the help of AI tools. If you find a mistake in my numbers, please open an issue in that project.
