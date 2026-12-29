@@ -39,8 +39,9 @@ The robot results come from simulation and public recordings. I have not tested 
 
 ## Software
 
-Three of my web apps are public, all about Warsaw.
+Four of my web apps are public. Three of them are about Warsaw.
 
+- [SkillPath](https://www.skillpath.pl) turns "I want to learn the guitar" into a study plan made of YouTube videos. The AI plans the modules but is never asked for a link, because language models make links up. Every video comes from YouTube search. The live site is a demo in Polish with four plans prepared in advance ([code](https://github.com/Ilniczak/skillpath)).
 - [gry.waw.pl](https://gry.waw.pl) is a set of ten short browser games about the city, in Polish and without a framework ([code](https://github.com/Ilniczak/gry-waw)).
 - [stolik](https://stolik-lime.vercel.app) is a map of cafés, coworking spaces and libraries, rated for working on a laptop ([code](https://github.com/Ilniczak/stolik)).
 - [Słońce na końcu ulicy](https://slonce-na-koncu-ulicy.vercel.app) calculates when the sun sets exactly at the end of ten Warsaw streets, and where to stand to see it ([code](https://github.com/Ilniczak/slonce-na-koncu-ulicy)).
